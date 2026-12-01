@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <service android:name="dev.agent.demo.TestKeyboard" android:permission="android.permission.BIND_INPUT_METHOD" android:exported="true" android:label="Runtime QA Keyboard">
+      <intent-filter><action android:name="android.view.InputMethod" /></intent-filter>
+      <meta-data android:name="android.view.im" android:resource="@xml/test_keyboard" />
+    </service>
+  </application>
+</manifest>

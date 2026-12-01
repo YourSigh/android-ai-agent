@@ -1,0 +1,4 @@
+<resources>
+  <string name="agent_service_label">AI 输入助手</string>
+  <string name="agent_service_description">经你开启后，在本地读取当前页面与输入框；可选局部截图。仅手动请求时向你配置的模型发送上下文，点击填入后写入原输入框，不自动发送消息。可随时在设置中停止或排除应用。</string>
+</resources>

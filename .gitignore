@@ -1,0 +1,16 @@
+**/build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.jks
+*.keystore
+.env*
+agent.local.properties
+captures/
+.DS_Store
+
+.signing/
+signing.local.properties
+
+/releases/
